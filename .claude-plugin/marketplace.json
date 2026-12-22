@@ -15,7 +15,7 @@
       "description": "Open any local HTML, comment on elements or chat, and the Claude Code session that built it edits the file in place (bring your own Anthropic API key). Adds /galley and /galley-stop.",
       "version": "0.2.0",
       "author": { "name": "Maggie Chen" },
-      "homepage": "https://github.com/manqianc/galley-lite",
+      "homepage": "https://github.com/manqianc/point-and-edit",
       "license": "MIT",
       "keywords": ["html", "editor", "claude-code", "local"]
     }
